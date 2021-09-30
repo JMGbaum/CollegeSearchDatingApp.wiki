@@ -1,0 +1,5 @@
+* [react](https://reactjs.org/docs/getting-started.html)
+* [react-native](https://reactnative.dev/docs/getting-started)
+* [react-native-gesture-handler](https://docs.swmansion.com/react-native-gesture-handler/docs/)
+* [react-google-charts](https://react-google-charts.com/)
+* [formik](https://formik.org/)
