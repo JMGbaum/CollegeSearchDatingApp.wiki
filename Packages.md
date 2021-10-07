@@ -1,5 +1,6 @@
 * [react](https://reactjs.org/docs/getting-started.html)
 * [react-native](https://reactnative.dev/docs/getting-started)
 * [react-native-gesture-handler](https://docs.swmansion.com/react-native-gesture-handler/docs/)
-* [react-google-charts](https://react-google-charts.com/)
+* [react-native-chart-kit](https://github.com/indiespirit/react-native-chart-kit)
+* [expo-linear-gradient](https://docs.expo.dev/versions/latest/sdk/linear-gradient/)
 * [formik](https://formik.org/)
